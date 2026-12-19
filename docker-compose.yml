@@ -1,7 +1,7 @@
 services:
   frps:
     container_name: frp--server
-    image: snowdreamtech/frps:0.69.1@sha256:dd38562286af13efe67d9bc61631daa4e98af362b7c82ebc2db9073f0c4b2012
+    image: snowdreamtech/frps:0.72.0-alpine@sha256:141bf86433cf6a315eef37dd49fc2dcc86dc8b8b62ac262826e00c265bb7ac60
     command:
       - frps
       - -c
