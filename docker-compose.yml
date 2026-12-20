@@ -98,7 +98,7 @@ services:
 
   authentik-outpost-infra:
     container_name: authentik--outpost-infra
-    image: ghcr.io/goauthentik/proxy:2026.8.7@sha256:fb5173f4f41add451f20b65490248ddaebea70ff0b552ec7b2520ebfdaf61d36
+    image: ghcr.io/goauthentik/proxy:2026.11.1@sha256:a6a7097b461c4ce4823363e0bd246352a1278edda66bf905d8aaf91e946bc90b
     networks:
       - traefik
     environment:
