@@ -49,7 +49,7 @@ services:
 
   traefik:
     container_name: traefik--server
-    image: traefik:v3.7.19@sha256:a6c0194dda77bcb804824580f36fa7edc56e315b1acfe933366c8b52844a78a4
+    image: traefik:v3.8.1@sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a
     volumes:
       - ./services/traefik/traefik.toml:/etc/traefik/traefik.toml:ro
       - ./services/traefik/middlewares.toml:/etc/traefik/dynamic/middlewares.toml:ro
